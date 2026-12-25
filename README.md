@@ -13,7 +13,15 @@ Cada instalación es independiente: Robi vive en tu computadora, no hay un servi
 | Linux (Ubuntu o Debian) | [Robi para Linux](https://github.com/PastorStudio/robi-app/releases/latest/download/Robi-Linux.deb) |
 | Android | [Robi para Android](https://github.com/PastorStudio/robi-app/releases/latest/download/Robi-Android.apk) |
 
-Instala primero la computadora y después el teléfono.
+Instala primero la computadora y después el teléfono. La app de iPhone está en preparación.
+
+## Novedades de la 1.34
+
+- Robi pone recordatorios, alarmas y eventos, y deja escritos tus mensajes desde el teléfono.
+- Puede usar otras aplicaciones de Android si tú se lo permites. Los bancos quedan siempre bloqueados.
+- La charla sigue sola, sin repetir su nombre.
+- Le cuentas quién eres y cómo quieres que trabaje, y puedes ver lo que ve cada robot.
+- Corregido el programa de Windows, que se cerraba al abrirlo.
 
 ## Qué necesitas
 
