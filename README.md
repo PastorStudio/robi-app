@@ -16,13 +16,12 @@ Cada instalación es independiente: Robi vive en tu computadora, no hay un servi
 
 Instala primero la computadora y después el teléfono.
 
-## Novedades de la 1.34
+## Novedades de la 1.35
 
-- Robi pone recordatorios, alarmas y eventos, y deja escritos tus mensajes desde el teléfono.
-- Puede usar otras aplicaciones de Android si tú se lo permites. Los bancos quedan siempre bloqueados.
-- La charla sigue sola, sin repetir su nombre.
-- Le cuentas quién eres y cómo quieres que trabaje, y puedes ver lo que ve cada robot.
-- Corregido el programa de Windows, que se cerraba al abrirlo.
+- **Windows:** Robi ya puede ejecutar comandos de la terminal con ChatGPT, con tus permisos.
+- **iPhone:** widgets con tus recordatorios, listas y cuentas de días; atajo de Siri «Hablar con Robi»; lista de permisos en Ajustes; y la opción de que atienda por su nombre mientras usas otra aplicación.
+- **iPhone:** ya se conecta fuera de casa por Tailscale.
+- Cada teléfono puede ser un robot con su propio nombre dentro del equipo.
 
 ## Qué necesitas
 
