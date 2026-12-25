@@ -12,8 +12,9 @@ Cada instalación es independiente: Robi vive en tu computadora, no hay un servi
 | Windows | [Robi para Windows](https://github.com/PastorStudio/robi-app/releases/latest/download/Robi-Windows.exe) (versión de prueba) |
 | Linux (Ubuntu o Debian) | [Robi para Linux](https://github.com/PastorStudio/robi-app/releases/latest/download/Robi-Linux.deb) |
 | Android | [Robi para Android](https://github.com/PastorStudio/robi-app/releases/latest/download/Robi-Android.apk) |
+| iPhone | [Robi para iPhone](https://github.com/PastorStudio/robi-app/releases/latest/download/Robi-iPhone.ipa) (versión de prueba, se instala con AltStore) |
 
-Instala primero la computadora y después el teléfono. La app de iPhone está en preparación.
+Instala primero la computadora y después el teléfono.
 
 ## Novedades de la 1.34
 
@@ -29,6 +30,7 @@ Instala primero la computadora y después el teléfono. La app de iPhone está e
 - **Windows:** Windows de 64 bits.
 - **Linux:** Ubuntu o Debian de 64 bits, con escritorio X11.
 - **Android:** Android 11 o posterior.
+- **iPhone:** iOS 17 o posterior, y una Mac o un Windows para instalar AltStore.
 - **Tu propia suscripción** de Claude o de ChatGPT. Robi no trae ninguna cuenta incluida y no te pide claves. Con Claude necesitas además tener instalado Claude Code en la computadora; Robi te muestra los pasos.
 
 ## Instalar
@@ -58,6 +60,18 @@ sudo apt install ./Robi-Linux.deb
 
 1. Abre el archivo descargado.
 2. Si el teléfono lo pide, permite instalar aplicaciones desde tu navegador.
+
+### iPhone
+
+La app de iPhone no está en la App Store. Se instala con [AltStore](https://altstore.io), que usa tu propia cuenta de Apple.
+
+1. Instala AltStore en el iPhone siguiendo los pasos de su página.
+2. Descarga Robi en el iPhone y guárdalo en Archivos.
+3. En AltStore, entra a «My Apps», toca **+** y elige el archivo.
+
+Con una cuenta gratuita de Apple, la app dura 7 días. AltStore la renueva si tu computadora tiene AltServer abierto en la misma red.
+
+En iPhone, Robi no puede usar otras aplicaciones, contestar llamadas ni escucharte con la app cerrada: Apple no lo permite.
 
 ## Empezar
 
